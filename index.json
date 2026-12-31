@@ -3,6 +3,27 @@
  "version": 1,
  "license": "ODbL-1.0",
  "contentsLicense": "DbCL-1.0",
- "commit": "777c74488cd4079655f1cc8f128c16aa92d38953",
- "maps": []
+ "commit": "a0045225e472327a871b7e4a74316166be01a015",
+ "maps": [
+  {
+   "id": "kannu-practice-room-09ae2f",
+   "name": "Kannu practice room",
+   "revision": 1,
+   "date": "2026-12-31",
+   "license": "ODbL-1.0",
+   "contentsLicense": "DbCL-1.0",
+   "credit": "ABC",
+   "folder": "maps/kannu-practice-room-09ae2f",
+   "bytes": 154458,
+   "mapBytes": 996,
+   "mapSha256": "543082dba19e8c622b192873b94623f651dd7ee3a0fd0024a7cac2ef7c456296",
+   "widthMetres": 4.0,
+   "depthMetres": 3.0,
+   "places": [
+    "Desk",
+    "Front door",
+    "Lift"
+   ]
+  }
+ ]
 }
