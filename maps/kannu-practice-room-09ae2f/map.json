@@ -1,0 +1,37 @@
+{
+ "format": "kannu-map",
+ "version": 1,
+ "id": "kannu-practice-room-09ae2f",
+ "name": "Kannu practice room",
+ "revision": 1,
+ "date": "2026-12-31",
+ "license": "ODbL-1.0",
+ "contentsLicense": "DbCL-1.0",
+ "credit": "ABC",
+ "files": {
+  "Map.bin": {
+   "bytes": 146428,
+   "sha256": "fbc24c277484bbefebaaa0801d305e00efa1d9eb8e9969b06b510ac94ac82d06"
+  },
+  "features.json": {
+   "bytes": 808,
+   "sha256": "32c5eb4736c3aa1318c9e770eee5bc6043ec6687e302d29796546be008241734"
+  },
+  "grid.json": {
+   "bytes": 1531,
+   "sha256": "f04eaf154b26d86c5ac52cee91fc2fd212b55b553a353e06ecdf602d2551987e"
+  },
+  "places.json": {
+   "bytes": 344,
+   "sha256": "d9748109be0dad95a0c9e57776f46a5abd8c9a8f915de76026aae3a4d4d4cd6a"
+  },
+  "room.jpg": {
+   "bytes": 5252,
+   "sha256": "077ba76553416ad8db6d23c7fb1d0c36b7bf3efdfcc634c33b9c2f86565fe9fc"
+  },
+  "room.json": {
+   "bytes": 95,
+   "sha256": "9095bc7583f441ff67e6564f6f474fc1d228c49d9dea1f295da47c0e5358fa17"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Desk",
+  "x": 2.55,
+  "y": -1.25,
+  "kind": "place",
+  "markX": 2.6,
+  "markY": -0.7
+ },
+ {
+  "name": "Front door",
+  "x": 1.25,
+  "y": -1.15,
+  "kind": "place",
+  "markX": 1.05,
+  "markY": -1.1
+ },
+ {
+  "name": "Lift",
+  "x": 4.25,
+  "y": 0.25,
+  "kind": "place",
+  "markX": 4.25,
+  "markY": 0.25
+ }
+]
