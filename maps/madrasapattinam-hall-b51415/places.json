@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Exit Bench",
+  "x": -0.275,
+  "y": 3.456,
+  "kind": "place",
+  "markX": -0.898,
+  "markY": 3.473
+ },
+ {
+  "name": "Individual Sofa",
+  "x": 2.405,
+  "y": 1.736,
+  "kind": "place",
+  "markX": 1.733,
+  "markY": 2.49
+ },
+ {
+  "name": "Coffee Table",
+  "x": 3.445,
+  "y": 1.286,
+  "kind": "place",
+  "markX": 3.738,
+  "markY": 1.847
+ },
+ {
+  "name": "3 Seater",
+  "x": 1.995,
+  "y": 0.836,
+  "kind": "place",
+  "markX": 2.049,
+  "markY": -0.103
+ },
+ {
+  "name": "Bay Side Recliner",
+  "x": 4.795,
+  "y": 1.576,
+  "kind": "place",
+  "markX": 5.144,
+  "markY": 2.288
+ },
+ {
+  "name": "Desk Side Recliner",
+  "x": 3.735,
+  "y": 1.056,
+  "kind": "place",
+  "markX": 4.163,
+  "markY": 0.459
+ },
+ {
+  "name": "Desk",
+  "x": 5.475,
+  "y": 0.496,
+  "kind": "place",
+  "markX": 5.97,
+  "markY": 0.108
+ },
+ {
+  "name": "Main Door",
+  "x": 0.815,
+  "y": 3.846,
+  "kind": "place",
+  "markX": 1.065,
+  "markY": 3.885
+ },
+ {
+  "name": "Sliding Door",
+  "x": -1.085,
+  "y": 0.346,
+  "kind": "place",
+  "markX": -1.095,
+  "markY": 0.315
+ },
+ {
+  "name": "Bedroom Door",
+  "x": 3.415,
+  "y": -0.254,
+  "kind": "place",
+  "markX": 3.36,
+  "markY": -0.77
+ }
+]

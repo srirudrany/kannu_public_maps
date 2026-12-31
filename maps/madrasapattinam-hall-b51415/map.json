@@ -1,0 +1,37 @@
+{
+ "format": "kannu-map",
+ "version": 1,
+ "id": "madrasapattinam-hall-b51415",
+ "name": "Madrasapattinam Hall",
+ "revision": 1,
+ "date": "2026-12-31",
+ "license": "ODbL-1.0",
+ "contentsLicense": "DbCL-1.0",
+ "credit": "ABC",
+ "files": {
+  "Map.bin": {
+   "bytes": 15093648,
+   "sha256": "e48099054e50c8edf40fc0a7ecd1711ed3f6d047c9e0b97ac07f0f6355b6c910"
+  },
+  "features.json": {
+   "bytes": 5248,
+   "sha256": "adb4e56ce8bc87b8ecf8699d6732686ae8fd479c59097b96c5ccc215352da998"
+  },
+  "grid.json": {
+   "bytes": 5707,
+   "sha256": "c2a52b358267d28609375221aed28922d52a148fd97e8eb2df16aa068d522cdc"
+  },
+  "places.json": {
+   "bytes": 1234,
+   "sha256": "f327df4bc50e7f09ad886ca245e56c94c146cd967597d9a40bc12523c682d3eb"
+  },
+  "room.jpg": {
+   "bytes": 28709,
+   "sha256": "24455933bd87b1e79dd1e6c989f620580fe1e7aceadb574fb9bb620f9cdcd7c5"
+  },
+  "room.json": {
+   "bytes": 129,
+   "sha256": "eef7d63304c6960119708718f3aeeeee696e7552ed6737dfd3402d42e75da9aa"
+  }
+ }
+}
