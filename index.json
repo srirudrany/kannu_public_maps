@@ -3,7 +3,7 @@
  "version": 1,
  "license": "ODbL-1.0",
  "contentsLicense": "DbCL-1.0",
- "commit": "a0045225e472327a871b7e4a74316166be01a015",
+ "commit": "b395fd5c93ee0c6de0cfc6c66433013fa8470b76",
  "maps": [
   {
    "id": "kannu-practice-room-09ae2f",
@@ -23,6 +23,33 @@
     "Desk",
     "Front door",
     "Lift"
+   ]
+  },
+  {
+   "id": "madrasapattinam-hall-b51415",
+   "name": "Madrasapattinam Hall",
+   "revision": 1,
+   "date": "2026-12-31",
+   "license": "ODbL-1.0",
+   "contentsLicense": "DbCL-1.0",
+   "credit": "ABC",
+   "folder": "maps/madrasapattinam-hall-b51415",
+   "bytes": 15134675,
+   "mapBytes": 1004,
+   "mapSha256": "3a735642810b4fa1b70ac4214f220cd5d7d15507f039681c766e7ae6da372400",
+   "widthMetres": 8.4,
+   "depthMetres": 6.1,
+   "places": [
+    "Exit Bench",
+    "Individual Sofa",
+    "Coffee Table",
+    "3 Seater",
+    "Bay Side Recliner",
+    "Desk Side Recliner",
+    "Desk",
+    "Main Door",
+    "Sliding Door",
+    "Bedroom Door"
    ]
   }
  ]
