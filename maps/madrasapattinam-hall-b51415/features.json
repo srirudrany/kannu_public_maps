@@ -1,0 +1,430 @@
+{
+ "format": "kannu-features",
+ "version": 1,
+ "units": "metres",
+ "objects": [
+  {
+   "id": "object-1",
+   "name": "Exit Bench",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      -1.09,
+      4.11
+     ],
+     [
+      -0.67,
+      4.11
+     ],
+     [
+      -0.7,
+      2.84
+     ],
+     [
+      -1.13,
+      2.84
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      -0.275,
+      3.456
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-2",
+   "name": "Individual Sofa",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      0.69,
+      2.95
+     ],
+     [
+      0.72,
+      2.03
+     ],
+     [
+      2.75,
+      2
+     ],
+     [
+      2.73,
+      2.98
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      2.405,
+      1.736
+     ],
+     "main": true
+    },
+    {
+     "at": [
+      1.125,
+      1.686
+     ],
+     "main": false
+    }
+   ]
+  },
+  {
+   "id": "object-3",
+   "name": "Coffee Table",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      3.15,
+      2.08
+     ],
+     [
+      3.21,
+      1.67
+     ],
+     [
+      3.58,
+      1.57
+     ],
+     [
+      4.11,
+      1.63
+     ],
+     [
+      4.36,
+      1.72
+     ],
+     [
+      4.43,
+      1.83
+     ],
+     [
+      4.27,
+      1.82
+     ],
+     [
+      4.26,
+      2.08
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      3.445,
+      1.286
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-4",
+   "name": "3 Seater",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      0.89,
+      0.4
+     ],
+     [
+      3.16,
+      0.44
+     ],
+     [
+      3.07,
+      -0.66
+     ],
+     [
+      1.03,
+      -0.63
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      1.995,
+      0.836
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-5",
+   "name": "Bay Side Recliner",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      4.81,
+      2.74
+     ],
+     [
+      4.74,
+      1.82
+     ],
+     [
+      5.5,
+      1.88
+     ],
+     [
+      5.55,
+      2.72
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      4.795,
+      1.576
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-6",
+   "name": "Desk Side Recliner",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      3.73,
+      0.96
+     ],
+     [
+      3.76,
+      0
+     ],
+     [
+      4.6,
+      -0.04
+     ],
+     [
+      4.56,
+      0.92
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      3.735,
+      1.056
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-7",
+   "name": "Bay Window",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      6.17,
+      1.82
+     ],
+     [
+      6.27,
+      0.87
+     ],
+     [
+      6.5,
+      0.86
+     ],
+     [
+      6.5,
+      0.62
+     ],
+     [
+      6.73,
+      0.51
+     ],
+     [
+      6.8,
+      0.65
+     ],
+     [
+      6.54,
+      0.89
+     ],
+     [
+      6.64,
+      1.55
+     ],
+     [
+      6.51,
+      1.84
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      5.645,
+      1.536
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-8",
+   "name": "Desk",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      5.71,
+      0.77
+     ],
+     [
+      6.19,
+      0.7
+     ],
+     [
+      6.18,
+      0.46
+     ],
+     [
+      6.35,
+      0.27
+     ],
+     [
+      6.36,
+      -0.35
+     ],
+     [
+      6.19,
+      -0.35
+     ],
+     [
+      6.07,
+      -0.42
+     ],
+     [
+      5.6,
+      -0.49
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      5.475,
+      0.496
+     ],
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "object-9",
+   "name": "Desk Chair",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      5.03,
+      0.28
+     ],
+     [
+      5.49,
+      0.2
+     ],
+     [
+      5.51,
+      -0.24
+     ],
+     [
+      5.16,
+      -0.09
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      5.275,
+      0.496
+     ],
+     "main": true
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "id": "door-1",
+   "name": "Main Door",
+   "use": "both",
+   "kind": "hinged",
+   "a": [
+    1.05,
+    4.32
+   ],
+   "b": [
+    1.08,
+    3.45
+   ],
+   "fromLeft": "push",
+   "fromRight": "pull"
+  },
+  {
+   "id": "door-2",
+   "name": "Sliding Door",
+   "use": "inside",
+   "kind": "sliding",
+   "a": [
+    -1.1,
+    1.12
+   ],
+   "b": [
+    -1.09,
+    -0.49
+   ]
+  },
+  {
+   "id": "door-3",
+   "name": "Bedroom Door",
+   "use": "both",
+   "kind": "hinged",
+   "a": [
+    2.99,
+    -0.79
+   ],
+   "b": [
+    3.73,
+    -0.75
+   ],
+   "fromLeft": "push",
+   "fromRight": "pull"
+  }
+ ],
+ "accessPoints": []
+}
