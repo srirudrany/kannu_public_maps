@@ -1,0 +1,5 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+index.json text eol=lf

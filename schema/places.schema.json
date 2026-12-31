@@ -1,0 +1,51 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "Named places and the spot to guide a person to",
+ "type": "array",
+ "maxItems": 2000,
+ "items": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "name",
+   "x",
+   "y",
+   "kind",
+   "markX",
+   "markY"
+  ],
+  "properties": {
+   "name": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 80
+   },
+   "x": {
+    "type": "number",
+    "minimum": -100000,
+    "maximum": 100000
+   },
+   "y": {
+    "type": "number",
+    "minimum": -100000,
+    "maximum": 100000
+   },
+   "kind": {
+    "enum": [
+     "place",
+     "room"
+    ]
+   },
+   "markX": {
+    "type": "number",
+    "minimum": -100000,
+    "maximum": 100000
+   },
+   "markY": {
+    "type": "number",
+    "minimum": -100000,
+    "maximum": 100000
+   }
+  }
+ }
+}

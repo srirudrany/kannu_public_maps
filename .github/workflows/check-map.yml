@@ -1,0 +1,35 @@
+name: Check map
+
+# Plain pull_request: submissions from forks get no secrets and no write access.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # The checking script comes from this repository's own branch, never from the submission.
+      # The submission itself is only fetched into git's storage and is not checked out.
+      - name: Check the map
+        env:
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-checkout --filter=blob:none --no-tags "https://github.com/$REPO" repo
+          git -C repo fetch --quiet --no-tags --filter=blob:none origin "+refs/pull/$NUMBER/head:refs/submission"
+          test "$(git -C repo rev-parse refs/submission)" = "$HEAD" || { echo "The submission has changed since. The newer check counts."; exit 1; }
+          mkdir trusted
+          git -C repo archive "$BASE" scripts schema | tar -x -C trusted
+          python3 -I trusted/scripts/check_maps.py pr --repo repo --base "$BASE" --head refs/submission \
+            --summary "$GITHUB_STEP_SUMMARY" --picture "https://raw.githubusercontent.com/$REPO/$HEAD"
