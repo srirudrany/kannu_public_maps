@@ -1,0 +1,68 @@
+{
+ "format": "kannu-features",
+ "version": 1,
+ "units": "metres",
+ "objects": [
+  {
+   "id": "object-1",
+   "name": "Desk",
+   "kind": "furniture",
+   "shape": {
+    "type": "polygon",
+    "corners": [
+     [
+      2.2,
+      -1
+     ],
+     [
+      3,
+      -1
+     ],
+     [
+      3,
+      -0.4
+     ],
+     [
+      2.2,
+      -0.4
+     ]
+    ]
+   },
+   "access": [
+    {
+     "at": [
+      2.55,
+      -1.25
+     ],
+     "main": true
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "id": "door-1",
+   "name": "Front door",
+   "use": "entrance",
+   "a": [
+    1.05,
+    -1.5
+   ],
+   "b": [
+    1.05,
+    -0.7
+   ]
+  }
+ ],
+ "accessPoints": [
+  {
+   "id": "access-1",
+   "name": "Lift",
+   "kind": "lift",
+   "at": [
+    4.25,
+    0.25
+   ]
+  }
+ ]
+}
